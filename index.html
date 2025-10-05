@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Shapes and Box Model</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            background-color: #f0f0f0;
+            color: #333;
+            text-align: center;
+        }
+
+        /* --- STYLES FOR SHAPES --- */
+        .shape-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-bottom: 50px;
+        }
+        .shape {
+            
+            width: 100px;
+            height: 100px;
+        }
+        .square {
+            background-color: #8e44ad;
+        }
+        .circle {
+            background-color: #2980b9;
+            border-radius: 50%; /* This turns a square into a circle */
+        }
+        .oval {
+            width: 150px; /* An oval is a circle with different width/height */
+            background-color: #27ae60;
+            border-radius: 50%;
+        }
+        .triangle-up {
+            /* Triangles are made by manipulating borders */
+            width: 0;
+            height: 0;
+            border-left: 50px solid transparent;
+            border-right: 50px solid transparent;
+            border-bottom: 100px solid #c0392b;
+        }
+
+        /* --- STYLES FOR BOX MODEL --- */
+        .box-model-container {
+            background-color: #f39c12; 
+            padding: 20px;
+            margin: 20px auto;
+            max-width: 400px;
+        }
+        .box-model {
+            background-color: #16a085; 
+            border: 10px solid #2c3e50; 
+            padding: 30px;
+            margin: 40px;
+        }
+        .content {
+            background-color: #ffffff; 
+            padding: 20px;
+            color: #000;
+        }
+        h1, h2 {
+            color: #333;
+        }
+
+    </style>
+</head>
+<body>
+
+    <h1>CSS Shapes & The Box Model</h1>
+
+    <section>
+        <h2>Basic CSS Shapes</h2>
+        <div class="shape-container">
+            <div class="shape square"></div>
+            <div class="shape circle"></div>
+            <div class="shape oval"></div>
+            <div class="shape triangle-up"></div>
+        </div>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>The CSS Box Model Explained</h2>
+        <div class="box-model-container">
+            <p style="color:white;">Margin (Orange)</p>
+            <div class="box-model">
+                <p style="color:white;">Border (Dark Blue) & Padding (Green)</p>
+                <div class="content">
+                    <strong>Content</strong><br>
+                    This is the content area.
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
